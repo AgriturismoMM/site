@@ -14,6 +14,6 @@ Puoi sempre passare a trovarci quando vuoi e chiedere disponibilità di persona.
 
 Suona il campanello sulla colonnina a sinistra del cancello, dove trovi la scritta «Poste e Pacchi».
 
-![Colonna bianca con il numero civico 297/F e il citofono; davanti, la cassetta nera con la scritta «Matteo Marchetti, Poste & Pacchi»](foto/ingresso.jpg){ .ingresso width="772" height="1030" loading="lazy" }
+![Colonna bianca con il numero civico e il citofono; davanti, la cassetta nera con la scritta «Matteo Marchetti, Poste & Pacchi»](foto/ingresso.jpg){ .ingresso width="772" height="1030" loading="lazy" }
 
 Il citofono è sulla colonna bianca, sotto il numero civico.

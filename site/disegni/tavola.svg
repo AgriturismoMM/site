@@ -1,0 +1,8 @@
+<svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="380" fill="#e8a08c"/><path d="M0 0H600V120Q300 190 0 120Z" fill="#dd8580"/>
+<rect y="262" width="600" height="118" fill="#fff4ec"/><path d="M0 262H600V278H0Z" fill="#f1d9cd"/>
+<ellipse cx="292" cy="318" rx="150" ry="30" fill="#e6cabd"/><ellipse cx="285" cy="308" rx="145" ry="29" fill="#fff"/><ellipse cx="285" cy="306" rx="98" ry="18" fill="#efe1d9"/>
+<path d="M205 303Q285 240 365 303Q285 326 205 303Z" fill="#c9553f"/><path d="M285 266Q340 272 365 303Q325 318 285 315Z" fill="#a43a35"/><path d="M262 276q18-26 40-10q-14 20-40 10z" fill="#3f6245"/>
+<path d="M455 325V165Q455 145 468 132V72H498V132Q511 145 511 165V325Z" fill="#24483a"/><path d="M489 72h9V132Q511 145 511 165V325H489Z" fill="#17352a"/><rect x="455" y="195" width="56" height="70" fill="#fbdcd3"/><rect x="466" y="60" width="34" height="18" fill="#8b2346"/>
+<path d="M75 165H147Q150 235 111 240Q72 235 75 165Z" fill="#fff" opacity=".55"/><path d="M75 192H147Q143 235 111 240Q79 235 75 192Z" fill="#8b2346"/><path d="M108 240h6v72h-6z" fill="#fff"/><ellipse cx="111" cy="314" rx="34" ry="7" fill="#fff"/>
+</svg>

@@ -35,7 +35,7 @@ nome_breve = "Agriturismo MM"
 bozza = true
 indirizzo = "Via Pratese, 297/F, 51100 Pistoia"   # indirizzo da rendere pubblico
 mappa = "https://maps.app.goo.gl/Xn1YGGTEE7ZFretz5"       # link Google Maps
-email = "agriturismoMM@tutamail.com"
+email = "agriturismo.mm@mail.com"
 # Foto originali in docs/foto/. La galleria compare quando l'elenco non è vuoto:
 # foto = [ { file = "tavola.jpg", alt = "Tavola apparecchiata sotto il pergolato" } ]
 foto = [

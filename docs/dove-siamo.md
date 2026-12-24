@@ -6,7 +6,9 @@ hide: [navigation, toc]
 
 # Dove siamo
 
-Siamo in Via Pratese, a Pistoia. Per farti guidare fin qui, apri la posizione in Google Maps. Se hai dubbi sulla strada, [scrivici](prenota.md).
+Siamo in a Pistoia, una ridente cittadina Toscana a meno di mezz'ora da Firenze.  
+**Per farti guidare fin qui, [apri la posizione in Google Maps](https://maps.app.goo.gl/JadeUsjdiq1wZpCK7)**.  
+Se hai dubbi sulla strada, [scrivici](prenota.md).
 
 Puoi sempre passare a trovarci quando vuoi e chiedere disponibilità di persona.
 

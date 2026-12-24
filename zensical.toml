@@ -2,7 +2,7 @@
 site_name = "Agriturismo Mordor Mauthausen"
 site_description = "Agriturismo Mordor Mauthausen, in Toscana: tavola e due camere, con accoglienza aperta a ogni persona."
 copyright = "Agriturismo Mordor Mauthausen"
-# site_url = "https://ACCOUNT.github.io/REPOSITORY/"   # da impostare quando c'è il repository
+site_url = "https://agriturismomm.github.io/site/"
 extra_css = ["stylesheets/sito.css"]
 extra_javascript = ["javascripts/prenota.js"]
 nav = [

@@ -1,0 +1,46 @@
+[project]
+site_name = "Agriturismo Mordor Mauthausen"
+site_description = "Agriturismo Mordor Mauthausen, in Toscana: tavola e due camere, con accoglienza aperta a ogni persona."
+copyright = "Agriturismo Mordor Mauthausen"
+# site_url = "https://ACCOUNT.github.io/REPOSITORY/"   # da impostare quando c'è il repository
+extra_css = ["stylesheets/sito.css"]
+extra_javascript = ["javascripts/prenota.js"]
+nav = [
+  { "Home" = "index.md" },
+  { "La tavola" = "tavola.md" },
+  { "Le camere" = "camere.md" },
+  { "Dove siamo" = "dove-siamo.md" },
+  { "Prenota" = "prenota.md" },
+]
+
+[project.theme]
+language = "it"
+logo = "img/logo.svg"
+favicon = "img/favicon.svg"
+custom_dir = "overrides"
+features = ["navigation.tabs", "navigation.tabs.sticky"]
+font.text = "Figtree"
+palette.scheme = "default"
+palette.primary = "custom"
+palette.accent = "custom"
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+
+[project.extra]
+generator = false
+nome_breve = "Agriturismo MM"
+# true = il sito resta fuori dai motori di ricerca
+bozza = true
+indirizzo = "Via Pratese, 297/F, 51100 Pistoia"   # indirizzo da rendere pubblico
+mappa = "https://maps.app.goo.gl/Xn1YGGTEE7ZFretz5"       # link Google Maps
+email = "agriturismoMM@tutamail.com"
+# Foto originali in docs/foto/. La galleria compare quando l'elenco non è vuoto:
+# foto = [ { file = "tavola.jpg", alt = "Tavola apparecchiata sotto il pergolato" } ]
+foto = [
+  { file = "carne.jpg", alt = "Carne alla brace a fette con rosmarino, davanti al camino acceso" },
+  { file = "pasta.jpg", alt = "Pasta larga al ragù con salvia e rosmarino" },
+  { file = "tartare.jpg", alt = "Tartare di carne con capperi, pomodoro e pane croccante" },
+  { file = "insegna.jpg", alt = "Muro grigio con due lettere M, alberi e cielo azzurro" },
+]

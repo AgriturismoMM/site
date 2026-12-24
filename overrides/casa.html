@@ -1,0 +1,32 @@
+{% extends "main.html" %}
+{% block container %}
+<div class="casa">
+  <a id="__skip" tabindex="-1"></a>
+  <section class="hero">{% include "disegni/colline.svg" %}
+    <div class="testo"><h1>Agriturismo</h1> 
+      <h1> Mordor  Mauthausen</h1>
+    <p>Buona cucina, due camere e il tempo per godersele. <span class="chi">Con chi vuoi <span class="fascia" role="img" aria-label="bandiera arcobaleno"><i></i><i></i><i></i><i></i><i></i><i></i></span></span></p>
+    <a class="btn chiaro" href="{{ 'prenota/' | url }}">Scrivici per prenotare</a>
+    <p class="benvenuto"><a href="#accoglienza">Qui ogni persona è benvenuta. Anche gli orchetti di Mordor.</a></p></div>
+  </section>
+  <section class="coppia">
+    <a href="{{ 'tavola/' | url }}">{% include "disegni/tavola.svg" %}<h2>La tavola</h2><p>Cucina toscana di stagione. Pochi posti, su prenotazione.</p><span>Scopri la tavola</span></a>
+    <a href="{{ 'camere/' | url }}">{% include "disegni/camera.svg" %}<h2>Le camere</h2><p>Soltanto due, per restare anche dopo cena.</p><span>Scopri le camere</span></a>
+  </section>
+  {% if config.extra.foto %}
+  <section class="galleria"><h2>Uno sguardo da vicino</h2><div>
+    {% for f in config.extra.foto %}<img src="{{ ('foto/' ~ f.file) | url }}" alt="{{ f.alt }}" loading="lazy">{% endfor %}
+  </div></section>
+  {% endif %}
+  <section class="aperta" id="accoglienza"><div class="fascia" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div><h2>Qui c'è posto per ogni persona</h2>
+    <p>Coppie, famiglie di ogni forma, amicizie, chi viaggia in solitaria. Le persone LGBTQ+ sono le benvenute, a tavola come in camera: vieni come sei, con chi ami.</p></div>
+  </section>
+  <section class="dove"><div><h2>Dove siamo</h2><p>{{ config.extra.indirizzo }}</p>
+    <a class="arrivo" href="{{ 'dove-siamo/#quando-arrivi' | url }}"><img src="{{ 'foto/ingresso.jpg' | url }}" alt="" width="772" height="1030" loading="lazy"><span>Quando arrivi, suona al citofono sotto il numero 297/F</span></a>
+    <p>Puoi sempre passare a trovarci quando vuoi e chiedere disponibilità di persona. <a href="{{ 'dove-siamo/' | url }}">Come trovarci</a></p>
+    <a class="btn" href="{{ config.extra.mappa }}" target="_blank" rel="noopener">Apri in Google Maps</a></div>
+    {% include "mappa.html" %}
+  </section>
+</div>
+{% endblock %}

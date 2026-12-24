@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block extrahead %}
+{% if config.extra.bozza %}<meta name="robots" content="noindex,nofollow">{% endif %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Domine:wght@600&display=swap">
+{% endblock %}
+{% block footer %}
+<footer class="piede">
+  <span class="firma"><img src="{{ 'img/logo.svg' | url }}" alt="" width="94" height="44"><strong>{{ config.site_name }}</strong></span>
+  <span>{{ config.extra.indirizzo or "Toscana" }}{% if config.extra.mappa %} · <a href="{{ config.extra.mappa }}">Mappa</a>{% endif %}</span>
+  {% if config.extra.email %}<a href="mailto:{{ config.extra.email }}">{{ config.extra.email }}</a>{% endif %}
+</footer>
+{% endblock %}

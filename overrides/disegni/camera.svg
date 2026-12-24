@@ -1,0 +1,7 @@
+<svg viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="380" fill="#5d3a5e"/><path d="M0 330H600V380H0Z" fill="#42293f"/>
+<rect x="60" y="50" width="190" height="200" fill="#f0c9a6"/><rect x="72" y="62" width="166" height="176" fill="#d9798a"/><circle cx="188" cy="130" r="22" fill="#ffe9c4"/><path d="M72 178Q130 145 238 182V238H72Z" fill="#74586f"/><path d="M72 208Q160 180 238 212V238H72Z" fill="#3f6245"/><path d="M112 214Q100 168 112 138Q124 168 112 214Z" fill="#17352a"/><path d="M151 62h8v176h-8z" fill="#f0c9a6"/><rect x="50" y="248" width="210" height="12" fill="#d9aa84"/>
+<path d="M300 345V165Q425 95 560 165V345Z" fill="#8f5a43"/><path d="M430 128Q500 132 560 165V345H430Z" fill="#744535"/>
+<path d="M285 345V268Q290 248 315 248H575Q600 248 600 268V345Z" fill="#fbdcd3"/><path d="M285 292H600V345H285Z" fill="#8b2346"/><path d="M285 292H600V304H285Z" fill="#a83a5c"/>
+<rect x="320" y="212" width="105" height="46" rx="16" fill="#fff"/><rect x="442" y="212" width="105" height="46" rx="16" fill="#f3e4de"/>
+</svg>

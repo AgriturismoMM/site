@@ -1,0 +1,18 @@
+{% extends "main.html" %}
+{% block content %}
+{{ page.content }}
+<form id="modulo" data-email="{{ config.extra.email }}">
+  <fieldset class="largo"><legend>Come possiamo aiutarti?</legend>
+    <label><input type="radio" name="tipo" value="tavolo" checked> Un tavolo</label>
+    <label><input type="radio" name="tipo" value="camera"> Una camera</label>
+    <label><input type="radio" name="tipo" value="info"> Informazioni</label></fieldset>
+  <label for="f-nome">Nome<input id="f-nome" autocomplete="name" required></label>
+  <label for="f-persone" data-per="tavolo camera">Persone<input id="f-persone" type="number" min="1" value="2" required></label>
+  <label for="f-data" data-per="tavolo camera"><span id="t-data">Data</span><input id="f-data" type="date" required></label>
+  <label for="f-ora" data-per="tavolo">Ora<input id="f-ora" type="time" required></label>
+  <label for="f-fine" data-per="camera" hidden>Partenza<input id="f-fine" type="date" required disabled></label>
+  <label class="largo" for="f-note"><span id="t-note">Note, allergie, richieste</span><textarea id="f-note" rows="4"></textarea></label>
+  <div class="largo azioni"><button class="btn">Prepara l'email</button></div>
+  <p class="largo">Non si apre nulla? Scrivi direttamente a <a href="mailto:{{ config.extra.email }}">{{ config.extra.email }}</a>.</p>
+</form>
+{% endblock %}

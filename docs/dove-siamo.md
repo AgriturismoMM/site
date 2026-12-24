@@ -16,4 +16,4 @@ Suona il campanello sulla colonnina a sinistra del cancello, dove trovi la scrit
 
 ![Colonna bianca con il numero civico 297/F e il citofono; davanti, la cassetta nera con la scritta «Matteo Marchetti, Poste & Pacchi»](foto/ingresso.jpg){ .ingresso width="772" height="1030" loading="lazy" }
 
-Il citofono è sulla colonna bianca, sotto il numero 297/F.
+Il citofono è sulla colonna bianca, sotto il numero civico.

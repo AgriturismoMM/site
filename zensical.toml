@@ -33,7 +33,7 @@ generator = false
 nome_breve = "Agriturismo MM"
 # true = il sito resta fuori dai motori di ricerca
 bozza = true
-indirizzo = "Via Pratese, 297/F, 51100 Pistoia"   # indirizzo da rendere pubblico
+indirizzo = "51100 Pistoia"   # indirizzo da rendere pubblico
 mappa = "https://maps.app.goo.gl/Xn1YGGTEE7ZFretz5"       # link Google Maps
 email = "agriturismo.mm@mail.com"
 # Foto originali in docs/foto/. La galleria compare quando l'elenco non è vuoto:

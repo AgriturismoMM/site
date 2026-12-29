@@ -52,7 +52,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 28px}le
 @media(max-width:720px){.casa .hero{min-height:840px}}
 @media(max-width:720px){.colline{top:auto;bottom:0;height:520px;width:936px;left:max(calc(55% - 660px),calc(100% - 936px))}}
 .mappa iframe{display:block;width:100%;height:400px;border:0;border-radius:4px}
-.chi{white-space:nowrap}.chi .fascia{display:inline-flex;flex-direction:column;width:34px;height:21px;margin-left:4px;border-radius:3px;overflow:hidden;vertical-align:middle;position:relative;top:-1px}
+.chi{white-space:nowrap}.chi .fascia{display:inline-flex;flex-direction:column;width:27px;height:17px;margin-left:4px;border-radius:2px;overflow:hidden;vertical-align:middle;position:relative;top:-1px}
 /* rilievo delle bandiere */
 .chi .fascia{box-shadow:0 0 0 .75px #000,0 2px 4px rgb(30 8 30/.35)}
 /* logo MM */

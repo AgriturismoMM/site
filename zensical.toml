@@ -36,11 +36,3 @@ bozza = true
 indirizzo = "51100 Pistoia"   # indirizzo da rendere pubblico
 mappa = "https://maps.app.goo.gl/Xn1YGGTEE7ZFretz5"       # link Google Maps
 email = "agriturismo.mm@mail.com"
-# Foto originali in docs/foto/. La galleria compare quando l'elenco non è vuoto:
-# foto = [ { file = "tavola.jpg", alt = "Tavola apparecchiata sotto il pergolato" } ]
-foto = [
-  { file = "carne.jpg", alt = "Carne alla brace a fette con rosmarino, davanti al camino acceso" },
-  { file = "pasta.jpg", alt = "Pasta larga al ragù con salvia e rosmarino" },
-  { file = "tartare.jpg", alt = "Tartare di carne con capperi, pomodoro e pane croccante" },
-  { file = "insegna.jpg", alt = "Muro grigio con due lettere M, alberi e cielo azzurro" },
-]

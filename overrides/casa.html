@@ -17,14 +17,9 @@
     <!-- {% include "mappa.html" %} -->
   </section>
   <section class="coppia">
-    <a href="{{ 'tavola/' | url }}">{% include "disegni/tavola.svg" %}<h2>La tavola</h2><p>Cucina toscana di stagione. Pochi posti, su prenotazione.</p><span>Scopri la tavola</span></a>
-    <a href="{{ 'camere/' | url }}">{% include "disegni/camera.svg" %}<h2>Le camere</h2><p>Soltanto due, per restare anche dopo cena.</p><span>Scopri le camere</span></a>
+    <a href="{{ 'camere/' | url }}"><img src="{{ 'foto/insegna.jpg' | url }}" alt="Muro grigio con due lettere M, alberi e cielo azzurro" width="698" height="513" loading="lazy"><h2>Le camere</h2><p>Soltanto due, per restare anche dopo cena.</p><span>Scopri le camere</span></a>
+    <a href="{{ 'tavola/' | url }}"><img src="{{ 'foto/pasta.jpg' | url }}" alt="Pasta larga al ragù con salvia e rosmarino" width="1051" height="780" loading="lazy"><h2>La tavola</h2><p>Cucina toscana di stagione. Pochi posti, su prenotazione.</p><span>Scopri la tavola</span></a>
   </section>
-  {% if config.extra.foto %}
-  <section class="galleria"><h2>Uno sguardo da vicino</h2><div>
-    {% for f in config.extra.foto %}<img src="{{ ('foto/' ~ f.file) | url }}" alt="{{ f.alt }}" loading="lazy">{% endfor %}
-  </div></section>
-  {% endif %}
   <section class="aperta" id="accoglienza"><div class="fascia" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <div><h2>Qui c'è posto per ogni persona</h2>
     <p>Coppie, famiglie di ogni forma, amicizie, chi viaggia in solitaria. Le persone LGBTQ+ sono le benvenute, a tavola come in camera: vieni come sei, con chi ami.</p></div>

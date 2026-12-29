@@ -44,8 +44,8 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 28px}le
 @media(min-width:76.25em){.md-sidebar--primary{display:none!important}}
 .md-header__button[for=__search],.md-header__button:has(.lucide-search),.md-header button[aria-label=Cerca]{display:none!important}
 .piede a{color:inherit;overflow-wrap:anywhere}
-.dove{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 7vw;align-items:center}.dove iframe{width:100%;height:380px;border:0;border-radius:4px}
-@media(max-width:720px){.dove{grid-template-columns:minmax(0,1fr)}.dove iframe{height:300px}}
+.dove{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:28px 7vw;align-items:center}.dove iframe{width:100%;height:380px;border:0;border-radius:4px}
+@media(max-width:720px){.dove{grid-template-columns:minmax(0,1fr)}.arrivo{max-width:280px}.dove iframe{height:300px}}
 @media(max-width:480px){.galleria div{grid-template-columns:minmax(0,1fr)}}
 .testo .benvenuto{display:flex;align-items:center;gap:12px;max-width:none;margin:22px 0 0;font-size:16px;font-weight:600}.benvenuto a{color:#fff;text-underline-offset:4px}.benvenuto .fascia{flex:none;width:42px;height:24px;border-radius:3px;overflow:hidden;flex-direction:column}
 #accoglienza{scroll-margin-top:90px}
@@ -64,10 +64,10 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 28px}le
 @media(max-width:480px){.md-header__title{font-size:15px}.md-header .md-logo img{height:20px}}
 @media(max-width:76.2344em){.md-header button[data-md-component=drawer]{order:-1}}
 @media(max-width:480px){.md-header .md-logo{margin:0;padding:8px 0}.md-header__title{font-size:14px;margin-left:12px!important}}
-.dove p a{color:var(--vino);text-underline-offset:4px}
+.dove .btn{min-height:60px;padding:12px 34px;font-size:20px;margin-top:8px}.dove p{font-size:clamp(21px,1.7vw,23px);line-height:1.5;text-wrap:pretty}.dove p a{color:var(--vino);text-underline-offset:4px}
 /* foto dell'ingresso */
 .md-typeset img.ingresso{display:block;width:100%;max-width:420px;height:auto;border-radius:4px}
-.arrivo{display:flex;align-items:center;gap:16px;margin:0 0 16px;color:var(--vino);text-underline-offset:4px}.arrivo img{flex:none;width:120px;height:auto;border-radius:4px}
+.arrivo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 /* rivelazione dello scherzo */
 #scherzo{margin-top:32px;padding:28px;background:var(--rosa);border-radius:4px;outline:0}#scherzo h2{margin-top:0}#scherzo p:last-child{margin-bottom:0}
 /* su telefono il disegno è ritagliato: gli orchetti restano dentro il bordo sinistro */

@@ -29,7 +29,7 @@ if (modulo) {
     m.id = "scherzo";
     m.tabIndex = -1;
     m.innerHTML = `<h2>Perdonaci! Questo sito è una burla.</h2>
-      <p>Il nostro amico MM ha soltanto del dubbio gusto in fatto di inferriate, ma gli vogliamo molto bene.</p>
+      <p>Il nostro amico MM ha soltanto del dubbio gusto in fatto di inferriate (e non solo), ma gli vogliamo molto bene.</p>
       <p>Però il cantiere MM è sempre aperto — la poesia non finisce mai.</p>
       <p>Ciafarasgnacchera.</p>`;
     modulo.replaceWith(m);

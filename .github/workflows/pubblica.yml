@@ -1,6 +1,9 @@
 name: Pubblica il sito
-# Solo avvio manuale: un push non mette nulla online.
-on: workflow_dispatch
+# Ogni push su main pubblica il sito. Si può anche avviare a mano.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
   pages: write

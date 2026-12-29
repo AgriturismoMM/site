@@ -28,10 +28,10 @@ if (modulo) {
     const m = document.createElement("div");
     m.id = "scherzo";
     m.tabIndex = -1;
-    m.innerHTML = `<h2>Perdonaci! Questo sito è una burla.</h2>
-      <p>Il nostro amico MM ha soltanto del dubbio gusto in fatto di inferriate (e non solo), ma gli vogliamo molto bene.</p>
-      <p>Però il cantiere MM è sempre aperto — la poesia non finisce mai.</p>
-      <p>Ciafarasgnacchera.</p>`;
+    m.innerHTML = `<h2>500 Internal Server Error:<br>the server returned <i>ciafarasgnacchera</i>.</h2>
+      <p>Perdonaci! Questo sito è in costruzione.</p>
+      <p>Ti consigliamo di passare direttamente a trovarci di persona.</p>
+      <p>Siamo aperti tutti i giorni.</p>`;
     modulo.replaceWith(m);
     m.focus();
     m.scrollIntoView({ block: "center" });

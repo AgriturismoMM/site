@@ -1,14 +1,14 @@
 [project]
 site_name = "Agriturismo Mordor Mauthausen"
-site_description = "Agriturismo Mordor Mauthausen, in Toscana: tavola e due camere, con accoglienza aperta a ogni persona."
+site_description = "Agriturismo Mordor Mauthausen, in Toscana: cucina e due camere, con accoglienza aperta a ogni persona."
 copyright = "Agriturismo Mordor Mauthausen"
 site_url = "https://agriturismomm.github.io/site/"
 extra_css = ["stylesheets/sito.css"]
 extra_javascript = ["javascripts/prenota.js"]
 nav = [
   { "Home" = "index.md" },
-  { "La tavola" = "tavola.md" },
-  { "Le camere" = "camere.md" },
+  { "La casa" = "casa.md" },
+  { "La cucina" = "cucina.md" },
   { "Dove siamo" = "dove-siamo.md" },
   { "Prenota" = "prenota.md" },
 ]

@@ -31,7 +31,7 @@ if (modulo) {
     m.innerHTML = `<h2>Perdonaci! Questo sito è una burla.</h2>
       <p>Il nostro amico MM ha soltanto del dubbio gusto in fatto di inferriate, ma gli vogliamo molto bene.</p>
       <p>Però il cantiere MM è sempre aperto — la poesia non finisce mai.</p>
-      <p>Per superare il cancello si paga pedaggio. Il cane tedesco accetta solo salsicce.</p>`;
+      <p>Ciafarasgnacchera.</p>`;
     modulo.replaceWith(m);
     m.focus();
     m.scrollIntoView({ block: "center" });

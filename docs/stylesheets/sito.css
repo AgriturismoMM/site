@@ -20,7 +20,7 @@
 .casa section{padding:clamp(48px,7vw,96px) max(5vw,18px)}
 .casa .hero{position:relative;overflow:hidden;min-height:min(760px,calc(100svh - 110px));color:#fff;background:#5d3a5e}
 .colline{position:absolute;inset:0;width:100%;height:100%}
-.testo{position:relative;max-width:620px}.testo p{font-size:20px;max-width:34ch;margin-bottom:26px}
+.testo{position:relative;max-width:780px}.testo p{font-size:20px;max-width:34ch;margin-bottom:26px}
 .coppia{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .coppia a{color:inherit;text-decoration:none}.coppia img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;margin-bottom:22px;border-radius:4px}
 .coppia h2{margin-bottom:8px}.coppia p{margin-bottom:8px}.coppia span{color:var(--vino);font-weight:600;text-decoration:underline;text-underline-offset:4px}

@@ -1,6 +1,6 @@
 ---
 template: dove.html
-description: Dove si trova l'Agriturismo Mordor Mauthausen, a Pistoia, e come aprire le indicazioni stradali.
+description: Dove si trova l'Agriturismo Mordor Montparnasse, a Pistoia, e come aprire le indicazioni stradali.
 hide: [navigation, toc]
 ---
 

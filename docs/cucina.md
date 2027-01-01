@@ -1,5 +1,5 @@
 ---
-description: La cucina dell'Agriturismo Mordor Mauthausen, cucina toscana su prenotazione.
+description: La cucina dell'Agriturismo Mordor Montparnasse, cucina toscana su prenotazione.
 hide: [navigation, toc]
 ---
 

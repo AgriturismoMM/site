@@ -1,6 +1,6 @@
 ---
 template: prenota.html
-description: Richiedi un tavolo o una camera all'Agriturismo Mordor Mauthausen.
+description: Richiedi un tavolo o una camera all'Agriturismo Mordor Montparnasse.
 hide: [navigation, toc]
 ---
 
